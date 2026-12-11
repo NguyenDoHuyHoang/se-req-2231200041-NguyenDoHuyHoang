@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:51:18.487Z",
+  "savedAt": "2026-12-11T04:28:23.282Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "b1564486-1512-4b42-88fa-21d5143e1978",
+      "title": "US001 (Student) - Register with a .edu email",
+      "description": "As a Student, I want to register with my .edu email address, so that only verified campus members can join the marketplace.\n\nAcceptance Criteria:\n- Emails that do not end with a valid .edu domain are rejected with an error message\n- A verification link is sent to the registered email\n- The account stays inactive until the link is confirmed",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"Only people with a valid .edu email address can create an account\" (Student Union President). As a Requirement Analyst, I consider this too vague to build. \"Valid\" is not defined: it is unclear whether alumni, staff, visiting students, or addresses from other universities' .edu domains are accepted, and how validity is checked (domain allow-list, or a verification link sent to the inbox). It also ignores institutions outside the US that do not use .edu. Without these rules, developers cannot implement or test the registration flow.",
     "ambiguity2": "Requirement: \"The app should force users to select a safe zone before they can chat\" (Campus Police). This statement is unclear about several points: who defines and maintains the list of Safe Exchange Zones, how many zones exist, and what \"force\" means (is chat fully blocked until a zone is chosen?). It also does not cover items that cannot be carried to a lobby (furniture, mini-fridges) or the case where both users disagree on the zone. These boundaries must be clarified before the rule can be specified and tested.",
