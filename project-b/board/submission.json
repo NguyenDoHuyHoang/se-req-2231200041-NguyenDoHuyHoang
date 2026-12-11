@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:28:23.282Z",
+  "savedAt": "2026-12-11T04:29:44.856Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "fdc94a43-1069-48bd-8a7d-65e29886624e",
+      "title": "US002 (Student) - Scan a textbook barcode to create a listing",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera, so that I do not have to type the ISBN and title manually.\n\nAcceptance Criteria:\n- A valid barcode fills in the ISBN and title in under 3 seconds\n- An unreadable barcode shows a manual entry form\n- I can edit the auto-filled fields before publishing",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
