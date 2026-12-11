@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:38:39.223Z",
+  "savedAt": "2026-12-11T04:39:28.546Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -66,6 +66,36 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "20a05ce2-3009-4a5b-a318-f75cbfe47123",
+      "title": "NFR Epic 1: Reliability: The kitchen display system must keep working offline for ",
+      "description": "Reliability: The kitchen display system must keep working offline for at least 10 minutes without crashing when the internet is lost, store incoming orders locally, and sync automatically without losing or duplicating orders once the connection returns.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "7ee52d86-ebbd-4ebb-a7e5-3d6a956a6e21",
+      "title": "NFR Epic 2: Performance: A new order must appear on the kitchen display in under 3",
+      "description": "Performance: A new order must appear on the kitchen display in under 3 seconds, and a Sold Out status change must be visible on student phones within 5 seconds, including during the lunch peak.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "70d26969-5ae9-4879-b584-8c598737a18e",
+      "title": "NFR Epic 3: Safety & Accuracy: Allergen information must be accurate and complete.",
+      "description": "Safety & Accuracy: Allergen information must be accurate and complete. When a student selects an allergen filter such as \"No Peanuts\", all items containing that allergen must be fully hidden from the menu, and the filter must remain active between sessions.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
       "owner": ""
     }
   ],
