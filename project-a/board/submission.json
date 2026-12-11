@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:43:50.138Z",
+  "savedAt": "2026-12-11T04:09:03.253Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "88ee37cb-2684-4c88-88ff-9c74262b3524",
+      "title": "US001 (Student) - Drag and drop courses into a calendar",
+      "description": "As a Student, I want to drag and drop courses onto a weekly calendar, so that I can see whether they fit my schedule.\n\nAcceptance Criteria:\n- Dragging a course places it in its time slot\n- Overlapping courses are highlighted in red\n- Removing a course frees its time slot",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"The system needs to stop them from even asking\" (Head of Advising). As a Requirement Analyst, I consider this statement too vague to build. It does not define what \"stop\" means: blocking course registration, showing an instant prerequisite checker, or automatically answering student emails. It has no measurable success criterion (e.g., reduce advising emails by 70%). The scope of \"prerequisite\" is also undefined (co-requisites, equivalent courses, transferred credits, waivers). These points must be clarified before the requirement can be analyzed for feasibility or tested.",
     "ambiguity2": "Requirement: \"The course catalog is ugly\" (Freshmen focus group). This statement is subjective and cannot be verified. It does not identify which part of the catalog is the problem (layout, search, filters, colors, or navigation), and it gives no measurable target for \"good\" (e.g., a student finds a course in under 30 seconds, or a usability score of at least 80). Without clear criteria, developers cannot decide when the requirement is satisfied, so it must be refined into specific, testable usability requirements.",
