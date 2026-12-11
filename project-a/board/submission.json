@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:13:00.935Z",
+  "savedAt": "2026-12-11T04:14:20.192Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "03116d30-847b-4ee0-8917-e52f90d05660",
+      "title": "US004 (Student) - View only my own schedule",
+      "description": "As a Student, I want to view only my own schedule and roadmap, so that my personal data stays private.\n\nAcceptance Criteria:\n- A logged-in student sees only their own roadmap\n- Opening another student's schedule URL returns \"Access denied\"\n- Each denied attempt is recorded in the system log",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": ""
     }
   ],
