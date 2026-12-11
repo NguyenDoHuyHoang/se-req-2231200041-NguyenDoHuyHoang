@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:31:59.360Z",
+  "savedAt": "2026-12-11T04:32:32.618Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": ""
+    },
+    {
+      "id": "b9396220-504c-4f8c-ac47-c15a5cc40d64",
+      "title": "US005 (Administrator) - Manage Safe Exchange Zones",
+      "description": "As an Administrator, I want to add, edit and deactivate Safe Exchange Zones, so that students only see current and approved meeting locations.\n\nAcceptance Criteria:\n- I can add a zone with a name and a location description\n- A deactivated zone no longer appears in the student zone list\n- Student accounts cannot open the zone management page",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
