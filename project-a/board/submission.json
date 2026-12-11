@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-12-11T03:39:11.265Z",
+  "groups": [
+    {
+      "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "469e39b6-6d2e-4f7f-b08b-4a472e631d57",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"The system needs to stop them from even asking\" (Head of Advising). As a Requirement Analyst, I consider this statement too vague to build. It does not define what \"stop\" means: blocking course registration, showing an instant prerequisite checker, or automatically answering student emails. It has no measurable success criterion (e.g., reduce advising emails by 70%). The scope of \"prerequisite\" is also undefined (co-requisites, equivalent courses, transferred credits, waivers). These points must be clarified before the requirement can be analyzed for feasibility or tested.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
