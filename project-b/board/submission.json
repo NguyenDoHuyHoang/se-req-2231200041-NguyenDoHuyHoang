@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:32:32.618Z",
+  "savedAt": "2026-12-11T04:32:54.993Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -65,6 +65,36 @@
       "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ea8984a2-b3a6-4b0f-b73a-e017fc3fd7e5",
+      "title": "NFR Epic 1: Security: Account creation must be restricted to verified .edu email a",
+      "description": "Security: Account creation must be restricted to verified .edu email addresses. The system must send a verification link and keep the account inactive until it is confirmed, and apply rate limiting to prevent fake or bulk account creation.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0abb5fd2-6c80-4452-8940-af5e4914db60",
+      "title": "NFR Epic 2: Safety & Trust: Every physical meetup must use an approved Safe Exchan",
+      "description": "Safety & Trust: Every physical meetup must use an approved Safe Exchange Zone, and chat must stay locked until a zone is selected. Users must be able to report a listing or a user, and administrators must be able to review reports.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3835aac2-3a1c-428c-9743-665c9795b1e4",
+      "title": "NFR Epic 3: Usability & Performance: The mobile app must support barcode scanning ",
+      "description": "Usability & Performance: The mobile app must support barcode scanning that fills in the ISBN and title in under 3 seconds, and a seller must be able to publish a listing in a few steps without manual typing of book details.",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
