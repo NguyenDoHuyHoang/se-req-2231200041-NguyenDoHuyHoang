@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-12-11T03:52:41.411Z",
+  "groups": [
+    {
+      "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "469e39b6-6d2e-4f7f-b08b-4a472e631d57",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"We need to reduce the queue\" (Cafeteria Manager). As a Requirement Analyst, I consider this too vague to build. It gives no target (e.g., reduce the average wait from 20 minutes to under 5 minutes), no time window (lunch peak or all day), and no way to measure the result. It also does not say how queue time is defined (from ordering to pickup, or from arrival to pickup). Without measurable criteria, the requirement cannot be tested or prioritize.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
