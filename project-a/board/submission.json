@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:09:03.253Z",
+  "savedAt": "2026-12-11T04:10:14.191Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "425c2eed-621c-4410-af28-aac47227bffc",
+      "title": "US002 (Student) - Warning for 8:00 AM classes",
+      "description": "As a Student, I want to receive a warning when I choose a class that starts at 8:00 AM, so that I can avoid a schedule I will oversleep.\n\nAcceptance Criteria:\n- A warning appears for any class starting at or before 8:00 AM\n- I can dismiss the warning and still add the class\n- No warning appears for classes starting after 8:00 AM",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
       "owner": ""
     }
   ],
