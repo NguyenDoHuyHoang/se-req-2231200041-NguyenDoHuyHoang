@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:37:51.963Z",
+  "savedAt": "2026-12-11T04:38:39.223Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": ""
+    },
+    {
+      "id": "d0c28f3e-3b5e-40f9-9d74-471c675039f7",
+      "title": "US005 (Staff) - Kitchen display works offline",
+      "description": "As kitchen staff, I want the kitchen display to keep working when the internet is lost, so that I can keep preparing orders despite the weak Wi-Fi.\n\nAcceptance Criteria:\n- The display keeps showing and accepting orders for at least 10 minutes offline\n- Orders sync automatically when the connection returns\n- No order is lost or duplicated after syncing",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": ""
     }
   ],
