@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:36:03.688Z",
+  "savedAt": "2026-12-11T04:36:51.892Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": ""
+    },
+    {
+      "id": "7c53d41b-1672-44f3-98c0-94b439cc501f",
+      "title": "US003 (Student) - See which items are sold out",
+      "description": "As a Student, I want to see which menu items are sold out, so that I do not order food that is no longer available.\n\nAcceptance Criteria:\n- Sold out items are marked and cannot be added to the cart\n- The status updates on my phone within 5 seconds of the kitchen change\n- If an item in my cart sells out, I see a message before checkout",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": ""
     }
   ],
