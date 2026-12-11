@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:55:34.506Z",
+  "savedAt": "2026-12-11T04:34:46.235Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "0f3ca881-3251-4662-a54e-c155d2aa5344",
+      "title": "US001 (Student) - Order food on my phone",
+      "description": "As a Student, I want to order food on my phone while walking from class, so that I can skip the long cafeteria queue.\n\nAcceptance Criteria:\n- I can add menu items to a cart and place an order\n- After placing the order I receive an order number\n- The order appears on the kitchen display in under 3 seconds",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"We need to reduce the queue\" (Cafeteria Manager). As a Requirement Analyst, I consider this too vague to build. It gives no target (e.g., reduce the average wait from 20 minutes to under 5 minutes), no time window (lunch peak or all day), and no way to measure the result. It also does not say how queue time is defined (from ordering to pickup, or from arrival to pickup). Without measurable criteria, the requirement cannot be tested or prioritize.",
     "ambiguity2": "Requirement: \"I need to be able to mark an item as Sold Out instantly\" (Chef). The word \"instantly\" has no measurable limit (e.g., visible to students within 5 seconds). The statement also does not specify what happens to orders already placed or items already in a student's cart, whether the item is hidden or greyed out on student phones, or who is allowed to change the status. These details must be defined before the requirement can be implemented and verified.",
