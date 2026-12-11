@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:50:32.105Z",
+  "savedAt": "2026-12-11T03:51:18.487Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"Only people with a valid .edu email address can create an account\" (Student Union President). As a Requirement Analyst, I consider this too vague to build. \"Valid\" is not defined: it is unclear whether alumni, staff, visiting students, or addresses from other universities' .edu domains are accepted, and how validity is checked (domain allow-list, or a verification link sent to the inbox). It also ignores institutions outside the US that do not use .edu. Without these rules, developers cannot implement or test the registration flow.",
     "ambiguity2": "Requirement: \"The app should force users to select a safe zone before they can chat\" (Campus Police). This statement is unclear about several points: who defines and maintains the list of Safe Exchange Zones, how many zones exist, and what \"force\" means (is chat fully blocked until a zone is chosen?). It also does not cover items that cannot be carried to a lobby (furniture, mini-fridges) or the case where both users disagree on the zone. These boundaries must be clarified before the rule can be specified and tested.",
     "conflictSolution": "Conflict: The University Legal Team states that the app cannot handle any money or process payments, while the Student Union President wants a 2% transaction fee to fund club activities. Collecting a percentage fee requires the system to track and move money, which contradicts the legal constraint.\n\nProposed solution: keep all payments outside the app (Venmo or cash) and do not charge any automatic fee. Instead, offer a voluntary \"Support the Student Union\" donation link or QR code that appears after a seller marks an item as sold. The Student Union receives donations directly, so the university never handles funds. Any mandatory fee model is escalated to the Legal Team for formal approval before it is considered. This respects the legal constraint and still gives the Union a funding channel.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security: Account creation must be restricted to verified .edu email addresses. The system must send a verification link and keep the account inactive until it is confirmed, and apply rate limiting to prevent fake or bulk account creation.",
+    "nfr2": "Safety & Trust: Every physical meetup must use an approved Safe Exchange Zone, and chat must stay locked until a zone is selected. Users must be able to report a listing or a user, and administrators must be able to review reports.",
+    "nfr3": "Usability & Performance: The mobile app must support barcode scanning that fills in the ISBN and title in under 3 seconds, and a seller must be able to publish a listing in a few steps without manual typing of book details."
   }
 }
