@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:30:42.728Z",
+  "savedAt": "2026-12-11T04:31:59.360Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "6116381a-8e0d-475d-b536-6f768205d909",
+      "title": "US004 (Student) - Select a Safe Exchange Zone before chatting",
+      "description": "As a Student, I want to choose a Safe Exchange Zone before chatting with a buyer or seller, so that our physical meetup takes place in a safe location.\n\nAcceptance Criteria:\n- The chat is locked until a zone is selected\n- Only approved zones (e.g., library lobby) appear in the list\n- The selected zone is displayed in the chat conversation",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": ""
     }
   ],
