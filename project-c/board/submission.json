@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:52:41.411Z",
+  "savedAt": "2026-12-11T03:53:40.842Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Requirement: \"We need to reduce the queue\" (Cafeteria Manager). As a Requirement Analyst, I consider this too vague to build. It gives no target (e.g., reduce the average wait from 20 minutes to under 5 minutes), no time window (lunch peak or all day), and no way to measure the result. It also does not say how queue time is defined (from ordering to pickup, or from arrival to pickup). Without measurable criteria, the requirement cannot be tested or prioritize.",
-    "ambiguity2": "",
+    "ambiguity2": "Requirement: \"I need to be able to mark an item as Sold Out instantly\" (Chef). The word \"instantly\" has no measurable limit (e.g., visible to students within 5 seconds). The statement also does not specify what happens to orders already placed or items already in a student's cart, whether the item is hidden or greyed out on student phones, or who is allowed to change the status. These details must be defined before the requirement can be implemented and verified.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
