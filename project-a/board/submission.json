@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:14:20.192Z",
+  "savedAt": "2026-12-11T04:15:09.171Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": ""
+    },
+    {
+      "id": "f53f6066-becb-4b83-8860-e0d5741126ef",
+      "title": "US005 (Administrator) - Advisor prerequisite override with audit log",
+      "description": "As an Administrator (academic advisor), I want to manually override a prerequisite for a student with special permission, so that valid exceptions can be handled and audited.\n\nAcceptance Criteria:\n- The override requires a written reason\n- Each override is logged with advisor, student, course and timestamp\n- Student accounts cannot see or use the override button",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
