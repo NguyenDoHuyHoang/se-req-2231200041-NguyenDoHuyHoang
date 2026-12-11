@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:54:49.797Z",
+  "savedAt": "2026-12-11T03:55:34.506Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"We need to reduce the queue\" (Cafeteria Manager). As a Requirement Analyst, I consider this too vague to build. It gives no target (e.g., reduce the average wait from 20 minutes to under 5 minutes), no time window (lunch peak or all day), and no way to measure the result. It also does not say how queue time is defined (from ordering to pickup, or from arrival to pickup). Without measurable criteria, the requirement cannot be tested or prioritize.",
     "ambiguity2": "Requirement: \"I need to be able to mark an item as Sold Out instantly\" (Chef). The word \"instantly\" has no measurable limit (e.g., visible to students within 5 seconds). The statement also does not specify what happens to orders already placed or items already in a student's cart, whether the item is hidden or greyed out on student phones, or who is allowed to change the status. These details must be defined before the requirement can be implemented and verified.",
     "conflictSolution": "Conflict: The Marketing Department wants to send a push notification at 11:30 AM offering a discount, which is the lunch peak. The Cafeteria Manager's goal is to reduce the queue. A discount sent at peak time increases demand exactly when the kitchen is busiest, which makes the queue longer.\n\nProposed solution: send the promotion earlier (example: 10:45 AM) ortie the discount to pickup time slots outside the peak, such as 11:00 or 1:15 PM. Limit the number of orders per time slot to protect kitchen capacity, and send notifications only to students who opted in. This keeps the marketing goal while supporting queue reduction.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability: The kitchen display system must keep working offline for at least 10 minutes without crashing when the internet is lost, store incoming orders locally, and sync automatically without losing or duplicating orders once the connection returns.",
+    "nfr2": "Performance: A new order must appear on the kitchen display in under 3 seconds, and a Sold Out status change must be visible on student phones within 5 seconds, including during the lunch peak.",
+    "nfr3": "Safety & Accuracy: Allergen information must be accurate and complete. When a student selects an allergen filter such as \"No Peanuts\", all items containing that allergen must be fully hidden from the menu, and the filter must remain active between sessions."
   }
 }
