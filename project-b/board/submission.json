@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T03:48:42.120Z",
+  "savedAt": "2026-12-11T03:49:45.756Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Requirement: \"Only people with a valid .edu email address can create an account\" (Student Union President). As a Requirement Analyst, I consider this too vague to build. \"Valid\" is not defined: it is unclear whether alumni, staff, visiting students, or addresses from other universities' .edu domains are accepted, and how validity is checked (domain allow-list, or a verification link sent to the inbox). It also ignores institutions outside the US that do not use .edu. Without these rules, developers cannot implement or test the registration flow.",
-    "ambiguity2": "",
+    "ambiguity2": "Requirement: \"The app should force users to select a safe zone before they can chat\" (Campus Police). This statement is unclear about several points: who defines and maintains the list of Safe Exchange Zones, how many zones exist, and what \"force\" means (is chat fully blocked until a zone is chosen?). It also does not cover items that cannot be carried to a lobby (furniture, mini-fridges) or the case where both users disagree on the zone. These boundaries must be clarified before the rule can be specified and tested.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
