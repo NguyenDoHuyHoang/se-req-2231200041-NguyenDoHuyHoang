@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:29:44.856Z",
+  "savedAt": "2026-12-11T04:30:42.728Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -32,6 +32,16 @@
       "id": "fdc94a43-1069-48bd-8a7d-65e29886624e",
       "title": "US002 (Student) - Scan a textbook barcode to create a listing",
       "description": "As a Student, I want to scan a textbook barcode with my phone camera, so that I do not have to type the ISBN and title manually.\n\nAcceptance Criteria:\n- A valid barcode fills in the ISBN and title in under 3 seconds\n- An unreadable barcode shows a manual entry form\n- I can edit the auto-filled fields before publishing",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "eca84d61-00b0-4316-95cf-1f38335c60a2",
+      "title": "US003 (Student) - Create an auction listing",
+      "description": "As a Student, I want to auction my items instead of setting a fixed price, so that I can sell them for the best offer.\n\nAcceptance Criteria:\n- I can set a starting price and an end time\n- A new bid must be higher than the current highest bid\n- When the auction ends, the highest bidder is shown and no payment is processed in the app",
       "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
       "status": "todo",
       "type": "User Story",
