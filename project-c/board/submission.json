@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:34:46.235Z",
+  "savedAt": "2026-12-11T04:36:03.688Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "a2494f37-10ca-4d5c-b17c-9a5ef49ac941",
+      "title": "US002 (Student) - Filter the menu by allergen",
+      "description": "As a Student with a nut allergy, I want to filter the menu by allergen such as \"No Peanuts\", so that unsafe items are completely hidden from my screen.\n\nAcceptance Criteria:\n- Items containing the selected allergen are not displayed\n- Clearing the filter shows the hidden items again\n- The filter stays active the next time I open the app",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": ""
     }
   ],
