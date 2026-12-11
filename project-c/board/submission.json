@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T04:36:51.892Z",
+  "savedAt": "2026-12-11T04:37:51.963Z",
   "groups": [
     {
       "id": "891bac23-7b3b-4162-be5d-a991cc164a2e",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "3ae209b6-2e90-4ebd-aa98-aa3f27edeaad",
+      "title": "US004 (Staff) - Mark an item as Sold Out instantly",
+      "description": "As a Chef (kitchen staff), I want to mark a menu item as Sold Out with one action, so that students stop ordering food we have run out of.\n\nAcceptance Criteria:\n- One tap marks the item as Sold Out\n- The change is visible to students within 5 seconds\n- I can reverse the status if the item is available again",
+      "groupId": "0bc65393-16e3-44fd-98e0-39839824ed97",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": ""
     }
   ],
